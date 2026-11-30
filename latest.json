@@ -1,7 +1,7 @@
 {
-    "version": "1.1.6",
-    "download_url": "https://github.com/asasoftwares/TargetTimer-Updates/releases/download/v1.1.6/TargetTimer-Setup.exe",
+    "version": "1.1.7",
+    "download_url": "https://github.com/asasoftwares/TargetTimer-Updates/releases/download/v1.1.7/TargetTimer-Setup.exe",
    "release_notes": [
-        "Устранена ошибка обновления"
+        "Устранена критическая ошибка"
     ]
 }
